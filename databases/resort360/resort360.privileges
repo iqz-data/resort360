@@ -1,0 +1,12 @@
+ALTER ROLE dn_rl_resort360_dev_readonly
+GRANT CONNECT, METADATA, EXECUTE, WRITE ON resort360;
+
+ALTER ROLE dn_rl_resort360_dev_developer
+GRANT ADMIN ON resort360;
+
+ALTER ROLE dn_rl_resort360_dev_qa
+GRANT CONNECT, METADATA, EXECUTE, WRITE ON resort360;
+
+ALTER ROLE dn_rl_resort360_dev_data_analyst
+GRANT CONNECT, METADATA, EXECUTE, WRITE ON resort360;
+
